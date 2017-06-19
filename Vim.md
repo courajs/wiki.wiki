@@ -40,18 +40,18 @@ Since my leader is comma, this means `,u` opens up the snippets for whatever cur
 
 I do find the more advanced snippet options pretty hard to remember. The full documentation is [here](https://github.com/SirVer/ultisnips/blob/master/doc/UltiSnips.txt), but these are the features I look up all the time:
 
-Default values for tabstops:
+### Default values for tabstops
 ```
 ${1:DEFAULT}
 ```
 
-You can use nested stops:
+### Nested tabstops
 ```
 ${1:http://www.${2:example.com}}
 ```
 So start typing to replace whole url, or hit tab to leave protocol and replace domain
 
-Snippet options ([full list][snippet-options]):
+### Snippet options ([full list][snippet-options])
 
 Option | Meaning
 --- | ---
