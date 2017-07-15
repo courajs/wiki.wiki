@@ -37,8 +37,15 @@ exit
 🚀 ~$
 ```
 
-- Persistent data volumes
-- Load balancer, finding ip/dns/hostname
+### Persistent data volumes
+The deployed redis instance you're left with won't work, because the getting started tutorial uses a host local volume.
+Read some of this stuff to get up to speed:
+- https://docs.docker.com/engine/tutorials/dockervolumes/#add-a-data-volume
+- https://docs.docker.com/compose/compose-file/#volumes
+- https://docs.docker.com/compose/compose-file/#volume-configuration-reference
+- https://docs.docker.com/docker-for-aws/persistent-data-volumes/
+
+### Load balancer, finding ip/dns/hostname
 
 [docker-aws-docs]: https://docs.docker.com/docker-for-aws/why/
 [connect-to-cloud-swarm]: https://docs.docker.com/docker-cloud/cloud-swarm/connect-to-swarm/#connect-to-a-swarm-with-a-docker-cloud-generated-run-command
