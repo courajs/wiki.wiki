@@ -1,3 +1,6 @@
+## Tips & Tricks
+- If you are iterating on the environment a service should have, you can create the service with CMD as `sleep 3600` or something. Then, there will be running containers for the service, and you can get in there with `docker exec -it <container_id> bash` or whatever.
+
 ## Get started with Docker: Epilogue
 So I followed the Docker getting started guide, but it ends a little abruptly. You create a cloud swarm, cool. You deploy to that swarm. Congratulations! The end.
 Ummm, I mean, how do I load the app? Where's it running? Did everything work properly?
