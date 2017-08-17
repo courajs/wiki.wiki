@@ -1,4 +1,3 @@
-# Tiny Research
 I do a ton of minuscule little research projects while I'm working. How does this thing work? Can I do this? Sometimes I forget a while later, and that's frustrating, so I thought I'd write them down somewhere.
 
 ## How can I get just the docker client into a docker image?
