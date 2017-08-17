@@ -29,3 +29,8 @@ module.exports = function(defaults) {
   return app.toTree();
 };
 ```
+
+## Why is my ember-cli command exiting, even though a child process is still running?
+A node process will exit automatically when there's nothing left to do - no timers schedules, no I/O waiting to complete, no child processes. So, an executing child process created with `child_process.spawn` should keep a node process alive - unless it exits with `process.exit` or receives an external termination signal.
+It turns out ember-cli just calls `process.exit` when it thinks a command is finished. There's a well defined execution process for commands, and plenty of places you can just return a Promise to have the cli wait, so the solution was just to do that, instead of trying to rely on Node's self-termination behavior.
+The offending `process.exit` is [here](https://github.com/ember-cli/ember-cli/blob/38f7a7307bf2fd0b857949b727b37f484f2e9a75/bin/ember#L40)
