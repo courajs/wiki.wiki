@@ -41,3 +41,6 @@ The offending `process.exit` is [here](https://github.com/ember-cli/ember-cli/bl
 If there's a `yarn.lock` - yes. If not - no, it says there's no `yarn.lock`.
 
 What about `npm ls`? No, it drops a big red UNMET DEPENDENCY message on you.
+
+## Does the 'close' event not fire on node child processes, when they inherit their parent stdio?
+No, it does fire. Not quite sure why. I guess child stdio streams are maybe some sort of wrapper around stuff? So they can close without the parent's streams closing?
