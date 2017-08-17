@@ -36,3 +36,8 @@ A node process will exit automatically when there's nothing left to do - no time
 It turns out ember-cli just calls `process.exit` when it thinks a command is finished. There's a well defined execution process for commands, and plenty of places you can just return a Promise to have the cli wait, so the solution was just to do that, instead of trying to rely on Node's self-termination behavior.
 
 The offending `process.exit` is [here](https://github.com/ember-cli/ember-cli/blob/38f7a7307bf2fd0b857949b727b37f484f2e9a75/bin/ember#L40)
+
+## Does `yarn list` work when dependencies aren't actually installed?
+If there's a `yarn.lock` - yes. If not - no, it says there's no `yarn.lock`.
+
+What about `npm ls`? No, it drops a big red UNMET DEPENDENCY message on you.
