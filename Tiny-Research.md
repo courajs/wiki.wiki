@@ -44,3 +44,12 @@ What about `npm ls`? No, it drops a big red UNMET DEPENDENCY message on you.
 
 ## Does the 'close' event not fire on node child processes, when they inherit their parent stdio?
 No, it does fire. Not quite sure why. I guess child stdio streams are maybe some sort of wrapper around stuff? So they can close without the parent's streams closing?
+Here's a test script:
+```js
+const {spawn} = require('child_process');
+let p = spawn('echo', ['hello'], {stdio: 'inherit'});
+p.on('close', ()=> console.log('close'));
+p.on('exit', ()=> console.log('exit'));
+setTimeout(()=>{}, 1000);
+```
+You see 'hello', then 'exit', then 'close', then a second later the command completes.
