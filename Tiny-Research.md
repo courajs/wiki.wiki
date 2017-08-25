@@ -53,3 +53,9 @@ p.on('exit', ()=> console.log('exit'));
 setTimeout(()=>{}, 1000);
 ```
 You see 'hello', then 'exit', then 'close', then a second later the command completes.
+
+## I want to poke around in a container that has stopped, to see if it did what I wanted it to
+### Can I just start the container with a new command?
+Seems like no.
+### Can I commit the container, then just run from the new image?
+Well, you won't have the same mounts unfortunately. And maybe not networks either? Or any flags you passed into the original run command?
