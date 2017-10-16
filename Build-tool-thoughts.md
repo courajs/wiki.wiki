@@ -1,0 +1,17 @@
+- https://www.solitr.com/blog/2014/02/broccoli-first-release/
+- https://twitter.com/tomdale/status/919894714211500033
+
+# Concerns
+- 1-to-1 file transforms
+- n-to-1 bundlers
+- n-to-m code splitters
+- accessing things like timestamps
+- caching
+- build invalidation/partial recompilation
+  - broccoli says its too complicated, just have plugins do their own caching
+  - maybe we could do pull-based references like glimmer/di?
+- sourcemaps
+- performance by not writing to disk
+- writing to disk when necessary (file timestamps, pass to external tool)
+- easy toolboxes (create-react-app, https://youtu.be/G39lKaONAlA?t=22m22s)
+- testing, debugging, feedback
