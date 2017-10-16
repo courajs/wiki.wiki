@@ -3,7 +3,7 @@
 
 # Concerns
 - 1-to-1 file transforms
-- n-to-1 bundlers
+- n-to-1 file bundlers (maybe multiple whole trees, like handling PATH)
 - n-to-m code splitters
 - accessing things like timestamps
 - caching
