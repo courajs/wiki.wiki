@@ -6,6 +6,7 @@
 - n-to-1 file bundlers (maybe multiple whole trees, like handling PATH)
 - n-to-m code splitters
 - Are linters a different thing that just validate/show messages? Or do they just generate some report file, and/or write directly to stdout or use this.ui or something?
+- Various sources - filesystem, network, generated
 - accessing things like timestamps
 - caching
 - build invalidation/partial recompilation
