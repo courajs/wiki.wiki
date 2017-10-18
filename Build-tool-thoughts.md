@@ -17,3 +17,16 @@
 - writing to disk when necessary (file timestamps, pass to external tool)
 - easy toolboxes (create-react-app, https://youtu.be/G39lKaONAlA?t=22m22s, ember-cli build/serve is like an awkwardly-hardcoded toolbox but maybe important for addon api reasons)
 - testing, debugging, feedback
+
+
+# Ed's thoughts
+- APIs should be about saying what you need, so implementation can tune & iterate a lot internally
+- Webpack & babel both expose too much power to plugins. This means
+  1. It's a mess that's hard to reason about
+  2. Core is constrained by the ecosystem, and can't make large changes to the internals
+- Ember-cli still exposes too much
+  - treeFor hooks are more powerful than necessary
+  - Look at top 100 ember-cli addons, what do they _actually_ do? Can we expose better extension points for just those operations?
+- Broccoli is actually a great low-level construct
+  - It's good at constructing dependency trees and invalidating them
+  - It does file watching in its weird way, because it's expensive, and you want a smart global thing handling it
