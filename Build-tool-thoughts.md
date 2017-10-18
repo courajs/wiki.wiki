@@ -5,8 +5,8 @@
 - 1-to-1 file transforms
 - n-to-1 file bundlers (maybe multiple whole trees, like handling PATH)
 - n-to-m code splitters
-- Are linters a different thing that just validate/show messages? Or do they just generate some report file, and/or write directly to stdout or use this.ui or something?
-- Various sources - filesystem, network, generated
+- are linters a different thing that just validate/show messages? Or do they just generate some report file, and/or write directly to stdout or use this.ui or something?
+- various sources - filesystem, network, generated
 - accessing things like timestamps
 - caching
 - build invalidation/partial recompilation
@@ -17,6 +17,14 @@
 - writing to disk when necessary (file timestamps, pass to external tool)
 - easy toolboxes (create-react-app, https://youtu.be/G39lKaONAlA?t=22m22s, ember-cli build/serve is like an awkwardly-hardcoded toolbox but maybe important for addon api reasons)
 - testing, debugging, feedback
+- plugin composition
+- a way for plugins to specify preconditions? "ES6 module code", "final step"
+- envision the ecosystem
+  - Example plugins
+  - Example toolboxes
+  - Example app composition/config
+  - Build flow development & feedback
+  - Plugin development & feedback
 
 
 # Ed's thoughts
@@ -30,3 +38,4 @@
 - Broccoli is actually a great low-level construct
   - It's good at constructing dependency trees and invalidating them
   - It does file watching in its weird way, because it's expensive, and you want a smart global thing handling it
+- Consider http2. Ideal bundle sizes are very different now.
