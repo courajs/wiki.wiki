@@ -25,6 +25,8 @@
   - Example app composition/config
   - Build flow development & feedback
   - Plugin development & feedback
+- targets, like ember-cli
+
 
 
 # Ed's thoughts
