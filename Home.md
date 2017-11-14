@@ -4,3 +4,4 @@ Welcome to the wiki wiki!
 - [[Tiny Research]] - Little questions I ask and answer while working
 - [[Streaming]]
 - [[Build tool thoughts]]
+- [[Hardware Projects]]
