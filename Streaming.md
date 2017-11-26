@@ -35,6 +35,7 @@
 - Easy for people to check the schedule
 - Info on upcoming streams
 - Landing page for the current stream
+- Dedicated "I'm new! What is stuff?" page
 
 ## Other future ideas
 - A forum or discord
