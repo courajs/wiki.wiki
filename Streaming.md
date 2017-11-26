@@ -1,2 +1,23 @@
-## Pre-stream checklist
-- [ ] Turn on do-not-disturb
+## Stream routine
+- Pre-stream countdown with some music
+- At t0, full-screen webcam, mug of coffee, plopped in chair. Hello hello! How are you? Just chat for a little while - questions, what are you working on, learn anything new? How's your day going, anything frustrating?
+- Then, description of what I have planned for the stream. Mention whether I plan to keep on topic or happy to get distracted.
+- Then jump in!
+
+## Strategies
+- Have a micro-goal. If everything ends up 100x harder than expected, what is one tiny piece of progress we can aim for?
+- Have backup plans for if we hit blockers on main project
+- If I'm hitting a block, just try to clearly describe the problem.
+
+## Setup
+- Fullscreen with a small webcam, floating red area or something to show what will be blocked by the webcam. Standard resolution and font sizes for terminal windows.
+
+## Materials
+- Website for people hearing about the stream to learn about it.
+- Easy for people to check the schedule
+- Info on upcoming streams
+- Landing page for the current stream
+
+
+## Topics
+- Tooling for automatic video conversion, youtube upload, etc.
