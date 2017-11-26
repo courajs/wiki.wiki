@@ -8,6 +8,7 @@
 - Have a micro-goal. If everything ends up 100x harder than expected, what is one tiny piece of progress we can aim for?
 - Have backup plans for if we hit blockers on main project
 - If I'm hitting a block, just try to clearly describe the problem.
+- Try to do most of the creative thinking beforehand. Pressure to design something on-stream is pretty rough.
 
 ## Setup
 - Fullscreen with a small webcam, floating red area or something to show what will be blocked by the webcam. Standard resolution and font sizes for terminal windows.
