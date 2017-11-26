@@ -13,7 +13,9 @@
 - go live
 - Pre-stream countdown with some music
 - At t0, full-screen webcam, mug of coffee, plopped in chair. Hello hello! How are you? Just chat for a little while - questions, what are you working on, learn anything new? How's your day going, anything frustrating?
-- Then, description of what I have planned for the stream. Mention whether I plan to keep on topic or happy to get distracted.
+- Then, description of what I have planned for the stream.
+- Mention whether I plan to keep on topic or happy to get distracted
+- Standard welcoming pitch - if you know more things please suggest, if you don't know something please ask. Sometimes people in chat will give a great explanation before I get to it, and I'll just leave it at that.
 - Then jump in!
 - Afterwards:
 - take down landing page
@@ -34,6 +36,8 @@
 - Info on upcoming streams
 - Landing page for the current stream
 
+## Other future ideas
+- A forum or discord
 
 ## Topics
 - Cardstack updates and daily work
