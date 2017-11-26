@@ -22,6 +22,8 @@
 
 ## Topics
 - Cardstack updates and daily work
+- Alarm clock electronics
+- Memo electronic
 - Tooling for automatic video conversion, youtube upload, etc.
 - ember-concurrency
 - monad talk
