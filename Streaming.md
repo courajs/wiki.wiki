@@ -20,4 +20,18 @@
 
 
 ## Topics
+- Cardstack updates and daily work
 - Tooling for automatic video conversion, youtube upload, etc.
+- ember-concurrency
+- monad talk
+- chat bot
+- twitch extension
+- git internals & fundamentals
+- Ur
+- Building the dream wiki
+- building the flash cards
+- who dat (why'd you follow twitter person?)
+- ember snapshot testing
+- blockchain talk
+- basic contract development
+- ethereum rss
