@@ -1,12 +1,12 @@
 ## todo
-- find a good thing to do a floaty red box or whatever for the webcam-blocked area
-- choose screen resolution, terminal font size, webcam size for stream
-- lay out a secrets screen, a countdown screen, and an after-stream screen
-- Look into xsplit or higher-powered paid alternatives to OBS
-- Design website and workflow for landing page, schedule, etc.
-- build a website and workflow for landing page, schedule, etc.
-- set up expense tracking
-- set up a pair stream with Suz
+- [ ] find a good thing to do a floaty red box or whatever for the webcam-blocked area
+- [ ] choose screen resolution, terminal font size, webcam size for stream
+- [ ] lay out a secrets screen, a countdown screen, and an after-stream screen
+- [ ] Look into xsplit or higher-powered paid alternatives to OBS
+- [ ] Design website and workflow for landing page, schedule, etc.
+- [ ] build a website and workflow for landing page, schedule, etc.
+- [ ] set up expense tracking
+- [ ] set up a pair stream with Suz
 
 ## Stream routine
 - Turn on landing page for stream
