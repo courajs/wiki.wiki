@@ -1,1 +1,2 @@
 the page
+[[other/page]]
